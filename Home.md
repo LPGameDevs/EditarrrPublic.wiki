@@ -11,7 +11,7 @@ To get involved or ask questions, join the GDFG Discord server:
 Editarrr is a public collaboration project to build a game that can be used for GDFG's annual level design competition. For more information check out:
 
  - [Game Design Document](https://github.com/LPGameDevs/EditarrrPublic/wiki/Game-Design-Document)
- - [Editarrr 2022 - Where it all began]()
+ - [Editarrr 2022 - Where it all began](https://github.com/LPGameDevs/EditarrrPublic/wiki/Editarrr-2022-(Where-it-all-began))
 
 ## Current progress
 
@@ -21,7 +21,7 @@ We have a github project board which shows all the current tasks being worked on
 
 There is also a Roadmap which intends to summarise the current plan and timeline for the next couple of steps.
 
- - [Roadmap]()
+ - [Roadmap](https://github.com/LPGameDevs/EditarrrPublic/wiki/Roadmap)
  - [Roadmap - Discussion](https://github.com/LPGameDevs/EditarrrPublic/issues/4)
 
 If you want to discuss additional features or you want to share your ideas, check our the ideas list:
