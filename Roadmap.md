@@ -1,1 +1,1 @@
-TBC
+TBC (until then, check https://github.com/LPGameDevs/EditarrrPublic/issues/4 )
