@@ -13,6 +13,13 @@ Editarrr is a public collaboration project to build a game that can be used for 
  - [Game Design Document](https://github.com/LPGameDevs/EditarrrPublic/wiki/Game-Design-Document)
  - [Editarrr 2022 - Where it all began](https://github.com/LPGameDevs/EditarrrPublic/wiki/Editarrr-2022-(Where-it-all-began))
 
+
+## Latest Build
+
+We have CI setup to always build the latest version of the game to Github Pages. 
+
+ - You can play the latest version of the game [HERE](https://lpgamedevs.github.io/EditarrrPublic/)
+
 ## Current progress
 
 We have a github project board which shows all the current tasks being worked on and overall progress of the game.
