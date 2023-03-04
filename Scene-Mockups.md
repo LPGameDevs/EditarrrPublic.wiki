@@ -10,3 +10,8 @@ These are visual references for the GUI and scene structure of the game. They ar
 
 ## Level selection scene
 ![image](https://user-images.githubusercontent.com/1744957/222894454-aca4e269-cf6f-4324-972a-afda2c58c511.png)
+
+## Gameplay scene
+
+![image](https://user-images.githubusercontent.com/1744957/222899005-4563b296-d02b-4d2c-a401-93dc84dd0c3d.png)
+
