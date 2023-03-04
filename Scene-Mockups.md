@@ -15,3 +15,8 @@ These are visual references for the GUI and scene structure of the game. They ar
 
 ![image](https://user-images.githubusercontent.com/1744957/222899005-4563b296-d02b-4d2c-a401-93dc84dd0c3d.png)
 
+## Menus
+
+![image](https://user-images.githubusercontent.com/1744957/222899943-25bde889-8879-473a-b7a0-b593351ad79e.png)
+
+
