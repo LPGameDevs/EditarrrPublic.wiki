@@ -2,6 +2,9 @@
 
 These are visual references for the GUI and scene structure of the game. They are only for reference/inspiration and if you want to deviate or have different ideas, feel free to try them.
 
+- [Mockups](https://excalidraw.com/#json=SzPU0Iop-F71WjadOzQyT,mTi3bGcrlMmMR6MH6akw6A)
+
+
 ## Username scene
 
 ![image](https://user-images.githubusercontent.com/1744957/222892242-f74c73c4-ac8a-40d3-b0f2-8a6a14186548.png)
