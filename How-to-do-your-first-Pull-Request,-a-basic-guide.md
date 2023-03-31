@@ -7,7 +7,6 @@
 - Already have a github account
 - Git installed on computer
 
-**Assuming **). 
 
 ### Steps to do your first PR! 
 
