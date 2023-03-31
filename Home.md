@@ -5,6 +5,7 @@
 To get involved or ask questions, join the GDFG Discord server:
 
 - [Join Discord](https://discord.com/invite/2C8eTsU)
+- Post your intro in [Contributor Intros](https://github.com/LPGameDevs/EditarrrPublic/discussions/19)
 
 ## What is Editarrr?
 
