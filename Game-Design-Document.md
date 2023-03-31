@@ -1,6 +1,7 @@
 Other GDD Pages:
 
 - [[GDD - Overview]]
+- [[GDD - Ideal Play Session]]
 
 
 ## Purpose
