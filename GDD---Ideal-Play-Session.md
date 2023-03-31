@@ -5,7 +5,7 @@
  - James is a gamer who loves story telling and wants to tell his stories in games.
 
 
-It is time for the December GDFG Level Design Competition.
+> It is time for the December GDFG Level Design Competition.
 
 ### Creation
 
