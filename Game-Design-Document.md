@@ -10,7 +10,7 @@ This game should be created by the community and not by one individual. It shoul
 
 `@yanniboi` (and sometimes `@zackavelli`) will have the final say on any decisions if required but will try to as much as possible find general consensus.
 
-## The game....
+## The aim of the Game
 
 **Elevator Pitch**
 
