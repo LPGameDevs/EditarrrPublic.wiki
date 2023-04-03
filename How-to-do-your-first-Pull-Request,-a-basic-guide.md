@@ -8,6 +8,11 @@
 - Git installed on computer
 
 
+### Video Guide
+
+[![Video Guide to Editarrr Contributing](https://img.youtube.com/vi/GOCWatlXC2U/0.jpg)](https://www.youtube.com/watch?v=GOCWatlXC2U)
+
+
 ### Steps to do your first PR! 
 
 
